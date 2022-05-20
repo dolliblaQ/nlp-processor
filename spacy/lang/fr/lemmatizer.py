@@ -85,3 +85,5 @@ class FrenchLemmatizer(Lemmatizer):
         forms = list(dict.fromkeys(forms))
         self.cache[cache_key] = forms
         return forms
+
+# updated 2022-05-20T07:45:39
