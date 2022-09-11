@@ -111,3 +111,5 @@ def test_annotating_components_from_config(config_str):
     nlp.config["training"]["annotating_components"] = []
     with pytest.raises(ValueError):
         train(nlp)
+
+# updated 2022-09-11T17:14:13
