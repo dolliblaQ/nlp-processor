@@ -676,3 +676,5 @@ def test_vectors_attr():
     nlp.vocab.set_vector("D", numpy.asarray([4, 5, 6]))
     assert nlp.vocab["D"].has_vector is True
     assert nlp.vocab["d"].has_vector is True
+
+# updated 2024-12-12T16:19:36
