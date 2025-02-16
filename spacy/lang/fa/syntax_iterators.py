@@ -49,3 +49,5 @@ def noun_chunks(doclike: Union[Doc, Span]) -> Iterator[Tuple[int, int, int]]:
 
 
 SYNTAX_ITERATORS = {"noun_chunks": noun_chunks}
+
+# updated 2025-02-16T20:11:57
