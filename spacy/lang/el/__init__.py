@@ -51,3 +51,5 @@ def make_lemmatizer(
 
 
 __all__ = ["Greek"]
+
+# updated 2025-09-15T17:44:46
